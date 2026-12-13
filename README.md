@@ -34,7 +34,8 @@ End-to-end credit risk analysis and stress-testing model built on **255,347 loan
 
 ## Visual Preview
 
-![Expected Loss Model Dashboard](<img width="1280" height="832" alt="dashboard_overview" src="https://github.com/user-attachments/assets/e8f2e077-d4be-425d-8f75-7eb2bf7cb12a" />
-)
-![AWS S3 3-Tier Data Architecture](<img width="1280" height="832" alt="S3_architecture" src="https://github.com/user-attachments/assets/41106319-5ec9-4772-b131-5545a8e06095" />
-)
+## Expected Loss Model Dashboard <img width="1280" height="832" alt="dashboard_overview" src="https://github.com/user-attachments/assets/72341fc2-4d2c-401f-b666-e86766b5f71c" />
+
+
+## AWS S3 3-Tier Data Architecture <img width="1280" height="832" alt="S3_architecture" src="https://github.com/user-attachments/assets/30f00ecc-a811-428e-95a1-24c2d319b580" />
+
